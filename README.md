@@ -9,8 +9,8 @@ Built with Laravel 13 and the official React starter kit (Inertia, React, TypeSc
 You need PHP 8.3 or newer (with the SQLite extension), Composer 2 and Node.js 22.
 
 ```bash
-git clone https://github.com/QyperXit/icaal-lead-dashboard.git
-cd icaal-lead-dashboard
+git clone https://github.com/QyperXit/lead-management-dashboard.git
+cd lead-management-dashboard
 composer setup
 composer run dev
 ```
